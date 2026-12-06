@@ -1,0 +1,10 @@
+LPVOID = Long Pointer to Void...
+
+It is a generic pointer that can point to any data type.
+
+In your code, it receives the address of an integer (`&id1` or `&id2`).
+
+HANDLE is a Windows data type used to store a reference 
+to a Windows resource, such as a thread, process, file, or event.
+Simply: HANDLE is like an ID/reference used to access
+ and manage a Windows resource.
